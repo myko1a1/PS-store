@@ -1,0 +1,171 @@
+@media (max-width: 768px) {
+    .computer-nav{
+        display: none;
+    }
+    .computer-header{
+        display: none;
+    }
+    .computer-content{
+        display: none;
+    }
+    .phone-header{
+        display: block;
+        z-index: 3;
+        width: 100%;
+        height: 12vh;
+        display: flex;
+        justify-content: space-around;
+        flex-direction: row;
+        align-items: center;
+        position: fixed;
+    }
+    .phone-search-bar{
+        width: 50vw;
+        height: 35px;
+    }
+    .phone-search-bar input{
+        width: 50vw;
+        border-radius: 20px;
+        background-color: #282633;
+        color: white;
+        border: none;
+        outline: none;
+        height: 35px;
+    }   
+    .phone-search-bar input:focus::placeholder{
+        opacity: 0;
+    }
+    .phone-header-buttons{
+        width: 20vw;
+        height: 35px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .phone-header-buttons a{
+        padding: 10px 8px;
+        background-color: #282633;
+        border-radius: 20px;
+    }
+    .phone-content{
+        display: block;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100vw;
+        height: 90vh;
+        overflow: scroll;
+    }
+    .phone-nav{
+        width: 100vw;
+        height: 10vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        z-index: 1;
+        background-color: #191720;
+        border-top: 3px solid #2f2d3c;
+    }
+    .phone-nav-buttons{
+        width:  50vw;
+        height: 30px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .phone-nav-buttons svg{
+        width: 23px;
+        height: 23px;
+    }
+    .phone-new-game-ad{
+        margin-top: 15vh;
+        width: 370px;
+        height: 350px;
+        background: #3E3952;
+        background: linear-gradient(180deg, rgba(62, 57, 82, 1) 0%, rgb(28, 26, 37) 68%);
+        border-radius: 30px;
+        border: 3px solid #47445a;
+        box-shadow: 2px 2px 2px 2px #2d2d2d28;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        text-decoration: none;
+    }
+    .phone-new-game-ad:hover{
+        border: 3px solid white;
+    }
+    .phone-new-game-ad .new-game-info{
+        z-index: 1;
+        width: 100%;
+        position: relative;
+        top: 30px;
+        padding-left: 5px;
+
+        
+    }
+    .new-game-info>p{
+        font-size: 20px;
+        margin-top: 10px;
+    }
+    .new-sign{
+        font-size: 18px;
+        
+    }
+     .phone-new-game-ad .price-block{
+        z-index: 1;
+        position: relative;
+        width: 50vw;
+        height: 50px;
+        top: 200px;
+        left: 70px;
+
+    }
+    .phone-new-game-ad img{
+        z-index: 0;
+        width: 100%;
+    }
+    .item-mpg{
+        width: 370px;
+        height: 30px;
+        margin-left: 3vw;
+    }
+    .popular-games{
+        margin-top: 15px;
+        width: 100%;
+        height: 100px;
+    }
+    .popular-game-block{
+        width: 100%;
+        display: flex;
+        align-items: center;
+
+    }
+    .accesories{
+        width: 370px;
+        height: 350px;
+        margin-top: 10px;
+    }
+    .library{
+        width: 370px;
+        height: 400px;
+        margin-top: 20px;
+        margin-bottom: 100px;
+    }
+    .library-games{
+        margin-top: 25px;
+        width: 100%;
+        height: 250px;
+    }
+    .updates{
+        position: absolute;
+        bottom: 50px;
+    }
+    .completed-upd{
+        width: 60vw;
+        height: 80px;
+    }
+    .upd-under{
+        width: 40vw;
+    }
+}
